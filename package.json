@@ -1,0 +1,21 @@
+{
+  "name": "mongle-expedition",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node scripts/sim.ts",
+    "art": "python tools/gen_art.py"
+  },
+  "dependencies": {
+    "preact": "^10.26.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
